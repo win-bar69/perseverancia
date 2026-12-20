@@ -2,11 +2,13 @@
 
 Un juego en 3D para el navegador: conduces el rover Perseverance por Marte, tomas fotos reales con sus cámaras y lees los datos de su misión.
 
+> **Proyecto de aprendizaje.** Está basado en el curso [Claude Code para Programadores](https://platzi.com/cursos/claude-code-dev/) de Platzi. No es una idea ni una construcción propia: lo realicé para aprender, siguiendo ese curso.
+
 ![Control de misión sobre la escena, con el rover al atardecer](docs/control-de-mision.jpg)
 
 ## Propósito
 
-Acercar la misión a cualquiera, sin conocimientos previos. En vez de leer una tabla de datos o buscar entre miles de fotos, te pones a los mandos del rover y los descubres jugando.
+Aprender a programar con Claude Code practicando lo que enseña el curso. El ejercicio consiste en acercar la misión a cualquiera, sin conocimientos previos: en vez de leer una tabla de datos o buscar entre miles de fotos, te pones a los mandos del rover y los descubres jugando.
 
 ## Qué hace
 
@@ -60,4 +62,11 @@ El terreno no copia el cráter Jezero. El rover va a 1,5 m/s, cuando el de verda
 
 ## Créditos
 
-Modelo 3D, fotografías e historial de manejos: NASA/JPL-Caltech. Este es un proyecto personal, sin relación con la NASA ni respaldo suyo.
+- **Curso en el que se basa:** [Claude Code para Programadores](https://platzi.com/cursos/claude-code-dev/), de Platzi.
+- **Modelo 3D, fotografías e historial de manejos:** NASA/JPL-Caltech.
+
+Es un ejercicio personal de aprendizaje, sin relación oficial con Platzi ni con la NASA, ni respaldo suyo.
+
+## Licencia
+
+El código se publica con licencia [MIT](LICENSE). La licencia no cubre el material de terceros, que conserva sus propias condiciones: el contenido del curso de Platzi, el modelo, las fotos y los datos de la NASA (`public/models`, `public/fotos`, `public/datos` y las imágenes de `docs`) y el decodificador Draco de Google (`public/draco`, Apache 2.0).

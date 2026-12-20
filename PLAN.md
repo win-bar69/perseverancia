@@ -1,5 +1,7 @@
 # Plan: paisaje marciano de película con el rover Perseverance
 
+**Origen:** ejercicio de aprendizaje basado en el curso [Claude Code para Programadores](https://platzi.com/cursos/claude-code-dev/) de Platzi; no es una construcción propia.
+
 **Intención:** abrir una página y ver Marte como en una escena de cine, con el rover como protagonista.
 
 ## Cómo ver el avance
