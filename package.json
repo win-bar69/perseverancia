@@ -1,0 +1,19 @@
+{
+  "name": "perseverancia",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "node scripts/check.mjs",
+    "fotos": "node scripts/fotos.mjs",
+    "manejos": "node scripts/manejos.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.4"
+  }
+}

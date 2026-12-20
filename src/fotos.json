@@ -1,0 +1,217 @@
+{
+  "Mastcam_Z_cams": [
+    {
+      "id": "ZR0_2073_0850969160_988EBY_N0940000ZCAM10072_1100LMJ",
+      "texto": "Cristales que brillan al sol",
+      "sol": 2073,
+      "fecha": "2026-12-19T16:45:26Z",
+      "ancho": 1608,
+      "alto": 1192,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/ZR0_2073_0850969160_988EBY_N0940000ZCAM10072_1100LMJ"
+    },
+    {
+      "id": "ZR0_2063_0850077570_144EBY_N0930226ZCAM04507_1100LMJ",
+      "texto": "Rocas afiladas en la ladera",
+      "sol": 2063,
+      "fecha": "2026-12-09T09:06:20Z",
+      "ancho": 1608,
+      "alto": 1192,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/ZR0_2063_0850077570_144EBY_N0930226ZCAM04507_1100LMJ"
+    },
+    {
+      "id": "ZR0_2065_0850261311_956EBY_N0930254ZCAM10066_1100LMJ",
+      "texto": "Una gran losa sobre la arena",
+      "sol": 2065,
+      "fecha": "2026-12-11T12:07:56Z",
+      "ancho": 1608,
+      "alto": 1192,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/ZR0_2065_0850261311_956EBY_N0930254ZCAM10066_1100LMJ"
+    },
+    {
+      "id": "ZL0_2064_0850173773_430EBY_N0930254ZCAM05065_0480LMJ",
+      "texto": "Las herramientas del rover y el horizonte",
+      "sol": 2064,
+      "fecha": "2026-12-10T11:48:46Z",
+      "ancho": 1608,
+      "alto": 1192,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/ZL0_2064_0850173773_430EBY_N0930254ZCAM05065_0480LMJ"
+    },
+    {
+      "id": "ZR0_2072_0850875141_785EBY_N0930254ZCAM04513_1100LMJ",
+      "texto": "Rocas redondeadas y porosas",
+      "sol": 2072,
+      "fecha": "2026-12-18T14:38:47Z",
+      "ancho": 1608,
+      "alto": 1192,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/ZR0_2072_0850875141_785EBY_N0930254ZCAM04513_1100LMJ"
+    },
+    {
+      "id": "ZL0_2064_0850169389_910EBY_N0930254ZCAM10065_1100LMJ",
+      "texto": "Bloques medio enterrados",
+      "sol": 2064,
+      "fecha": "2026-12-10T10:35:50Z",
+      "ancho": 1607,
+      "alto": 1192,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/ZL0_2064_0850169389_910EBY_N0930254ZCAM10065_1100LMJ"
+    }
+  ],
+  "NavCams": [
+    {
+      "id": "NLF_2072_0850880529_847ECM_N0940000NCAM14072_04_195J",
+      "texto": "La montaña tras la loma",
+      "sol": 2072,
+      "fecha": "2026-12-18T16:08:00Z",
+      "ancho": 1288,
+      "alto": 968,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2072_0850880529_847ECM_N0940000NCAM14072_04_195J"
+    },
+    {
+      "id": "NLF_2070_0850717589_351ECM_N0930254NCAM00347_01_195J",
+      "texto": "El brazo trabajando sobre las rocas",
+      "sol": 2070,
+      "fecha": "2026-12-16T18:52:18Z",
+      "ancho": 1288,
+      "alto": 968,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2070_0850717589_351ECM_N0930254NCAM00347_01_195J"
+    },
+    {
+      "id": "NLF_2072_0850880186_784ECM_N0940000NCAM02072_01_195J",
+      "texto": "La cubierta del rover y la llanura",
+      "sol": 2072,
+      "fecha": "2026-12-18T16:02:16Z",
+      "ancho": 1288,
+      "alto": 968,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2072_0850880186_784ECM_N0940000NCAM02072_01_195J"
+    },
+    {
+      "id": "NLF_2071_0850806309_897ECM_N0930254NCAM00347_04_195J",
+      "texto": "Las huellas de sus ruedas",
+      "sol": 2071,
+      "fecha": "2026-12-17T19:31:00Z",
+      "ancho": 1288,
+      "alto": 968,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2071_0850806309_897ECM_N0930254NCAM00347_04_195J"
+    },
+    {
+      "id": "NLF_2068_0850537693_550ECM_N0930254NCAM00347_01_195J",
+      "texto": "El brazo extendido sobre el suelo",
+      "sol": 2068,
+      "fecha": "2026-12-14T16:54:02Z",
+      "ancho": 1288,
+      "alto": 968,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2068_0850537693_550ECM_N0930254NCAM00347_01_195J"
+    },
+    {
+      "id": "NLF_2072_0850880442_849ECM_N0940000NCAM14072_04_195J",
+      "texto": "Roca clara bajo la colina",
+      "sol": 2072,
+      "fecha": "2026-12-18T16:06:33Z",
+      "ancho": 1288,
+      "alto": 968,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2072_0850880442_849ECM_N0940000NCAM14072_04_195J"
+    }
+  ],
+  "hazcams_front": [
+    {
+      "id": "FLF_2073_0850970963_802ECM_N0940000FHAZ00206_01_295J",
+      "texto": "El brazo y su sombra sobre la roca",
+      "sol": 2073,
+      "fecha": "2026-12-19T17:15:15Z",
+      "ancho": 1280,
+      "alto": 960,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2073_0850970963_802ECM_N0940000FHAZ00206_01_295J"
+    },
+    {
+      "id": "FLF_2060_0849814260_758ECM_N0930000FHAZ00206_01_295J",
+      "texto": "Los instrumentos, en primer plano",
+      "sol": 2060,
+      "fecha": "2026-12-06T07:56:42Z",
+      "ancho": 1280,
+      "alto": 960,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2060_0849814260_758ECM_N0930000FHAZ00206_01_295J"
+    },
+    {
+      "id": "FLF_2071_0850808110_804ECM_N0930254FHAZ00206_01_295J",
+      "texto": "Última luz de la tarde",
+      "sol": 2071,
+      "fecha": "2026-12-17T20:01:01Z",
+      "ancho": 1280,
+      "alto": 960,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2071_0850808110_804ECM_N0930254FHAZ00206_01_295J"
+    },
+    {
+      "id": "FLF_2068_0850537865_133ECM_N0930254FHAZ00206_01_295J",
+      "texto": "La sombra alargada del brazo",
+      "sol": 2068,
+      "fecha": "2026-12-14T16:56:53Z",
+      "ancho": 1280,
+      "alto": 960,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2068_0850537865_133ECM_N0930254FHAZ00206_01_295J"
+    },
+    {
+      "id": "FLF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J",
+      "texto": "Una mañana de trabajo",
+      "sol": 2067,
+      "fecha": "2026-12-13T11:25:57Z",
+      "ancho": 1280,
+      "alto": 960,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J"
+    }
+  ],
+  "WATSON": [
+    {
+      "id": "SIF_2068_0850539281_312EBY_N0930254SRLC00361_0000LMJ",
+      "texto": "Cristales vistos de muy cerca",
+      "sol": 2068,
+      "fecha": "2026-12-14T17:20:31Z",
+      "ancho": 1606,
+      "alto": 1192,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SIF_2068_0850539281_312EBY_N0930254SRLC00361_0000LMJ"
+    },
+    {
+      "id": "SIF_2073_0851000150_417EBY_N0940000SRLC08061_0000LMJ",
+      "texto": "De noche, con sus propias luces",
+      "sol": 2073,
+      "fecha": "2026-12-20T01:21:50Z",
+      "ancho": 1606,
+      "alto": 1192,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SIF_2073_0851000150_417EBY_N0940000SRLC08061_0000LMJ"
+    },
+    {
+      "id": "SIF_2073_0850973414_425EBY_N0940000SRLC02500_0000LMJ",
+      "texto": "Entre el sol y la sombra",
+      "sol": 2073,
+      "fecha": "2026-12-19T17:56:08Z",
+      "ancho": 1607,
+      "alto": 1192,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SIF_2073_0850973414_425EBY_N0940000SRLC02500_0000LMJ"
+    },
+    {
+      "id": "SIF_2071_0850823495_738EBY_N0930254SRLC08057_0000LMJ",
+      "texto": "Un bulto de roca iluminado de noche",
+      "sol": 2071,
+      "fecha": "2026-12-18T00:17:31Z",
+      "ancho": 1607,
+      "alto": 1192,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SIF_2071_0850823495_738EBY_N0930254SRLC08057_0000LMJ"
+    },
+    {
+      "id": "SIF_2071_0850822636_007EBY_N0930254SRLC08057_0000LMJ",
+      "texto": "Grietas llenas de arena",
+      "sol": 2071,
+      "fecha": "2026-12-18T00:03:12Z",
+      "ancho": 1607,
+      "alto": 1192,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SIF_2071_0850822636_007EBY_N0930254SRLC08057_0000LMJ"
+    },
+    {
+      "id": "SIF_2071_0850808211_000EBY_N0930254SRLC00539_0000LMJ",
+      "texto": "Relieves con luz rasante",
+      "sol": 2071,
+      "fecha": "2026-12-17T20:02:43Z",
+      "ancho": 1607,
+      "alto": 1192,
+      "enlace": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SIF_2071_0850808211_000EBY_N0930254SRLC00539_0000LMJ"
+    }
+  ]
+}

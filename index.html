@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perseverance en Marte</title>
+  <link rel="icon" href="data:,">
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #000; }
+    canvas { display: block; opacity: 0; transition: opacity 1.4s ease-out; }
+    .listo canvas { opacity: 1; }
+    .banda { position: fixed; left: 0; right: 0; height: max(0px, calc((100vh - 100vw / 2.39) / 2)); min-height: 6vh; background: #000; }
+    #arriba { top: 0; }
+    #abajo { bottom: 0; }
+    .texto { position: fixed; left: 3vw; bottom: 1.6vh; color: #d9b99a; font: 12px/1 system-ui, sans-serif; letter-spacing: .35em; text-transform: uppercase; }
+    #ayuda { left: auto; right: 3vw; transition: opacity 1.5s; }
+    .conduciendo #ayuda { opacity: .35; }
+    #carga { left: 0; right: 0; bottom: 50%; text-align: center; transition: opacity 1s; }
+    .listo #carga { opacity: 0; }
+    @media (max-width: 1000px) { .texto { letter-spacing: .12em; } #titulo { display: none; } #ayuda { left: 3vw; right: 3vw; text-align: center; } }
+  </style>
+</head>
+<body>
+  <div class="banda" id="arriba"></div>
+  <div class="banda" id="abajo"></div>
+  <div class="texto" id="titulo">Perseverance · cráter Jezero</div>
+  <div class="texto" id="ayuda">WASD conducir · T control de misión · clic en un punto: foto</div>
+  <div class="texto" id="carga">Preparando Marte…</div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

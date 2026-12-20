@@ -1,0 +1,58 @@
+/* Control de misión: prolonga la banda negra superior sobre el cielo */
+.mision {
+  position: fixed; top: 0; left: 0; right: 0; box-sizing: border-box; padding: 1.4vh 3vw 24px;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 2.6vw;
+  background: linear-gradient(rgba(6, 3, 2, .94) 60%, rgba(6, 3, 2, .74) 86%, transparent);
+  color: #ffe9cd; font: 13px/1.35 system-ui, sans-serif; pointer-events: none;
+  opacity: 0; transition: opacity .5s, translate .4s ease-in-out, visibility .4s;
+}
+.listo .mision { opacity: 1; }
+.mision.oculta { translate: 0 -100%; visibility: hidden; }
+.con-foto .mision, .con-foto .puesta { opacity: 0; visibility: hidden; }
+.mision h2, .mision p { margin: 0; font-weight: 400; }
+.mision h2 { font-size: 13px; color: #d9b99a; }
+.mision .valor { font-size: 27px; line-height: 1.2; font-weight: 600; white-space: nowrap; }
+.mision header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 8px; }
+.mision .fuente { font-size: 11px; color: #a98c72; }
+.dato[data-dato="luz"] .valor, .dato[data-dato="luz"] .frase { font-variant-numeric: tabular-nums; }
+
+.grafica { display: grid; grid-template-columns: 48px 1fr auto; column-gap: 6px; margin: 5px 0 6px; font-size: 11px; line-height: 14px; color: #a98c72; }
+.eje { white-space: nowrap; }
+.eje.alto { grid-area: 1 / 1; } .eje.bajo { grid-area: 1 / 1; align-self: end; }
+.eje.desde { grid-area: 2 / 2; } .eje.hasta { grid-area: 2 / 3; }
+.trazo { grid-area: 1 / 2 / 2 / 4; position: relative; height: 46px; border-bottom: 1px solid #5d4636; pointer-events: auto; cursor: crosshair; }
+.trazo svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.trazo path { vector-effect: non-scaling-stroke; fill: none; }
+.trazo .linea { stroke: #f0953f; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.trazo .linea.barras { stroke-width: 1; stroke-linecap: butt; opacity: .7; }
+.trazo .relleno { fill: #f0953f; opacity: .12; }
+.punto-final { position: absolute; width: 8px; height: 8px; margin: -6px; border: 2px solid #0a0503; border-radius: 50%; background: #f0953f; display: none; }
+[data-estado="listo"] .punto-final { display: block; }
+.guia, .globo { position: absolute; opacity: 0; pointer-events: none; }
+.guia { top: 0; bottom: 0; width: 1px; background: #ffe9cd; }
+.globo { top: -24px; translate: -50% 0; padding: 3px 8px; border-radius: 3px; background: #2a1710; color: #d9b99a; white-space: nowrap; font-size: 12px; }
+.globo b { color: #ffe9cd; font-weight: 600; }
+.leyendo .guia, .leyendo .globo { opacity: 1; }
+
+.puesta {
+  position: fixed; left: 3vw; bottom: calc(1.6vh + 24px); display: flex; align-items: center; gap: 12px;
+  color: #d9b99a; font: 14px/1 system-ui, sans-serif; font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 4px #000; opacity: 0; transition: opacity .6s;
+}
+.listo .puesta { opacity: 1; }
+.puesta button { padding: 7px 11px; border: 0; border-radius: 4px; background: #8a4a24; color: #fff3e2; font: 13px system-ui, sans-serif; cursor: pointer; }
+.puesta button[hidden] { display: none; }
+.puesta button:hover { background: #a65a2d; }
+.puesta button:focus-visible { outline: 2px solid #ffdf9f; outline-offset: 2px; }
+
+@media (max-width: 1000px) {
+  .mision { gap: 10px 14px; padding-left: 2vw; padding-right: 2vw; font-size: 12px; }
+  .mision h2 { font-size: 12px; }
+  .mision .valor { font-size: 19px; }
+  .grafica { grid-template-columns: 1fr auto; }
+  .eje.alto, .eje.bajo, .eje.desde { display: none; }
+  .trazo { grid-area: 1 / 1 / 2 / 3; height: 32px; } .eje.hasta { grid-area: 2 / 2; }
+  .puesta { left: 0; right: 0; justify-content: center; }
+}
+@media (max-width: 620px) { .mision { grid-template-columns: 1fr 1fr; } }
+@media (max-height: 560px) { .mision .frase, .eje.desde, .eje.hasta { display: none; } .trazo { height: 30px; } }
